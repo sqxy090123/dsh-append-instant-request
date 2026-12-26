@@ -8,6 +8,12 @@ Wenn DeepSeek Harness ein Tool ausführt und der Benutzer Nachrichten sendet, di
 
 ## Installation
 
+Installiere direkt von GitHub:
+
+```sh
+dsh plugin add github:sqxy090123/dsh-append-instant-request
+```
+
 Wählen Sie in der DSH-Seite **Plugins** die Option **Plugin hinzufügen** und zeigen Sie auf dieses Repository-Verzeichnis. Im Verzeichnis `dist/` liegt außerdem das mit `npm pack` erzeugte Paket.
 
 ## Verhalten
@@ -16,7 +22,7 @@ Wählen Sie in der DSH-Seite **Plugins** die Option **Plugin hinzufügen** und z
 - Ein Klick auf die Papierflieger-Schaltfläche einer Nachricht verschiebt sie in die Sendeliste für den nächsten Schritt. Mehrere Klicks werden in Klickreihenfolge angeordnet.
 - Vor der nächsten Modellanfrage werden nur die ausgewählten Benutzernachrichten zu einer Kontextnachricht mit der Quelle „Zusätzliche Informationen“ zusammengefasst.
 - Die injizierte Nachricht erscheint als Zeile „Kontextinjektion“. Beim Aufklappen werden die ursprünglichen Eingaben nummeriert und mit Zeilenumbrüchen angezeigt.
-- Der Text der Injektion für das Modell bleibt englisch. Zeilentitel, Quellenbezeichnung und Zusammenfassung folgen der DSH-Oberflächensprache: Englisch, vereinfachtes Chinesisch, traditionelles Chinesisch, Japanisch, Koreanisch, Russisch, Deutsch und Französisch.
+- Der Text der Injektion für das Modell bleibt englisch. Zeilentitel, Quellenbezeichnung und Zusammenfassung folgen der DSH-Oberflächensprache: Englisch, vereinfachtes Chinesisch, Japanisch, Spanisch, Französisch, Deutsch, Russisch und Portugiesisch.
 - Nicht angeklickte Nachrichten werden weder verschoben noch gelöscht; sie folgen dem normalen DSH-Warteschlangenverhalten für den nächsten Durchlauf.
 - Wird ein Schritt mit ausgewählten Nachrichten abgelehnt oder abgebrochen, gibt der Claim-Fallback von DSH die Nachrichten an die Warteschlange zurück.
 - Es wird keine separate Schaltfläche in der Warteschlangenzeile hinzugefügt; die vorhandene Papierflieger-Schaltfläche (interne Aktion `steer`) dient als „sofort senden“.

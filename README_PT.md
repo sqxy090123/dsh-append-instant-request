@@ -8,6 +8,12 @@ Quando o DeepSeek Harness está executando uma ferramenta e o usuário envia men
 
 ## Instalação
 
+Instale diretamente do GitHub:
+
+```sh
+dsh plugin add github:sqxy090123/dsh-append-instant-request
+```
+
 Na página **Plugins** do DSH, escolha **Adicionar plugin** e aponte para o diretório deste repositório. O diretório `dist/` também contém o pacote gerado por `npm pack`.
 
 ## Comportamento

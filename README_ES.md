@@ -8,6 +8,12 @@ Cuando DeepSeek Harness ejecuta una herramienta y el usuario envía mensajes que
 
 ## Instalación
 
+Instala directamente desde GitHub:
+
+```sh
+dsh plugin add github:sqxy090123/dsh-append-instant-request
+```
+
 En la página **Plugins** de DSH, elige **Añadir plugin** y apunta al directorio de este repositorio. El directorio `dist/` también contiene el paquete generado con `npm pack`.
 
 ## Comportamiento

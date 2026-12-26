@@ -8,7 +8,13 @@ When DeepSeek Harness is running a tool and the user sends messages that enter t
 
 ## Installation
 
-In the DSH **Plugins** page, choose **Add plugin** and point it at this repository directory. The `dist/` directory also contains the `npm pack` artifact.
+Install directly from GitHub:
+
+```sh
+dsh plugin add github:sqxy090123/dsh-append-instant-request
+```
+
+You can also choose **Add plugin** in the DSH **Plugins** page and point it at this repository directory. The `dist/` directory contains the `npm pack` artifact. The plugin has no build step and no `prepare` script.
 
 ## Behavior
 
@@ -16,7 +22,7 @@ In the DSH **Plugins** page, choose **Add plugin** and point it at this reposito
 - Clicking a queued message’s paper-plane button moves it into the next-step send list. Clicking several messages orders them by click order.
 - Before the next model request, only the selected user messages are merged into one context message whose source is “Appended info”.
 - The injected message is shown as a context-injection row. Expanding it reveals the original input, numbered and separated by line breaks.
-- The model-facing injection text is English for consistent processing. The row title, source label, and summary follow the DSH interface language: English, Simplified Chinese, Traditional Chinese, Japanese, Korean, Russian, German, and French.
+- The model-facing injection text is English for consistent processing. The row title, source label, and summary follow the DSH interface language: English, Simplified Chinese, Japanese, Spanish, French, German, Russian, and Portuguese.
 - Messages that are not clicked are neither moved nor deleted; they keep the normal DSH queue behavior for the next turn.
 - If a selected step is rejected or cancelled, DSH’s claim fallback returns the selected messages to the waiting queue.
 - No separate queue-row button is added; the existing paper-plane send button (internal action `steer`) is reused as “send immediately”.

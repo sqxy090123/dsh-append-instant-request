@@ -8,6 +8,12 @@ Lorsque DeepSeek Harness exécute un outil et que l’utilisateur envoie des mes
 
 ## Installation
 
+Installez directement depuis GitHub :
+
+```sh
+dsh plugin add github:sqxy090123/dsh-append-instant-request
+```
+
 Dans la page **Plugins** de DSH, choisissez **Ajouter un plugin** et pointez vers le répertoire de ce dépôt. Le répertoire `dist/` contient également le paquet généré par `npm pack`.
 
 ## Comportement
@@ -16,7 +22,7 @@ Dans la page **Plugins** de DSH, choisissez **Ajouter un plugin** et pointez ver
 - Un clic sur le bouton en forme d’avion en papier d’un message le déplace dans la liste d’envoi de l’étape suivante. Plusieurs clics sont ordonnés selon l’ordre des clics.
 - Avant la requête suivante au modèle, seuls les messages utilisateur sélectionnés sont fusionnés en un message de contexte dont la source est « Informations ajoutées ».
 - Le message injecté s’affiche sous forme de ligne « Injection de contexte ». En le dépliant, on voit la saisie d’origine, numérotée et séparée par des sauts de ligne.
-- Le texte de l’injection destiné au modèle reste en anglais. Le titre de la ligne, le libellé de source et le résumé suivent la langue de l’interface DSH : anglais, chinois simplifié, chinois traditionnel, japonais, coréen, russe, allemand et français.
+- Le texte de l’injection destiné au modèle reste en anglais. Le titre de la ligne, le libellé de source et le résumé suivent la langue de l’interface DSH : anglais, chinois simplifié, japonais, espagnol, français, allemand, russe et portugais.
 - Les messages non cliqués ne sont ni déplacés ni supprimés ; ils suivent le comportement normal de la file DSH pour le tour suivant.
 - Si l’étape des messages sélectionnés est rejetée ou annulée, le mécanisme de retour claim de DSH remet les messages dans la file d’attente.
 - Aucun bouton distinct n’est ajouté à la ligne de file ; le bouton existant en forme d’avion en papier (action interne `steer`) est réutilisé comme « envoyer immédiatement ».

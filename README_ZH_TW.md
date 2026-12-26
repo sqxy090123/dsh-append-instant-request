@@ -10,6 +10,12 @@
 
 ## 安裝
 
+直接從 GitHub 安裝：
+
+```sh
+dsh plugin add github:sqxy090123/dsh-append-instant-request
+```
+
 在 DSH 的「外掛」頁面選擇「新增外掛」，指向本儲存庫目錄即可安裝為本機外掛。儲存庫的 `dist/` 目錄也包含 `npm pack` 產生的安裝包。
 
 ## 行為

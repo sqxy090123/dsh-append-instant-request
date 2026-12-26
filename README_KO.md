@@ -10,6 +10,12 @@ DeepSeek Harness가 도구를 실행하는 동안 사용자가 보낸 메시지�
 
 ## 설치
 
+GitHub에서 직접 설치합니다.
+
+```sh
+dsh plugin add github:sqxy090123/dsh-append-instant-request
+```
+
 DSH의 **플러그인** 페이지에서 **플러그인 추가**를 선택하고 이 저장소 디렉터리를 지정합니다. `dist/` 디렉터리에는 `npm pack`으로 생성한 패키지도 포함되어 있습니다.
 
 ## 동작
