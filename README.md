@@ -21,3 +21,7 @@
 
 - 仅适用于会调用工具的模型轮次；普通文本回复期间点击立即发送仍按 DSH 原有引导行为处理。
 - 依赖当前 DSH 的 `agent/pre-step`、`agent/turn-stopping` 与 `session/event` 行为，已在 DSH `0.4.0-alpha.2` 上验证。
+
+## 许可证
+
+MIT
