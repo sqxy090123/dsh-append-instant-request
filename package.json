@@ -1,0 +1,32 @@
+{
+  "name": "@local/dsh-tool-append-info",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "保留工具执行期间的等待队列，将用户点击立即发送的排队消息按点击顺序合并为追加信息上下文注入。",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sqxy090123/dsh-tool-append-info.git"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-alpha.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

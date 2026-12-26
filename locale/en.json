@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Tool append messages",
+    "description": "Keeps messages queued while tools are running, and turns the ones you send immediately into one ordered “append info” context injection before the next model step."
+  }
+}
