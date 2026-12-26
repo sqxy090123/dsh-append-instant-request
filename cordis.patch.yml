@@ -1,4 +1,3 @@
 - insert:
-    - id: tool-append-info
-      name: '@local/dsh-tool-append-info'
-
+    - id: append-instant-request
+      name: '@local/dsh-append-instant-request'
