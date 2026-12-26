@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sofortige Zusatzanfrage",
+    "description": "Behält die Warteschlange bei und sendet ausgewählte Nachrichten sofort als „Zusätzliche Informationen“ in Klickreihenfolge."
+  }
+}

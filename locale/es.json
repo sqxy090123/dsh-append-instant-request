@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Solicitud de adición inmediata",
+    "description": "Conserva la cola y envía inmediatamente los mensajes seleccionados como contexto «Información añadida», en el orden de los clics."
+  }
+}

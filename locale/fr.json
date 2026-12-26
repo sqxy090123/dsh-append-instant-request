@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Demande d’ajout immédiate",
+    "description": "Conserve la file d’attente et envoie immédiatement les messages sélectionnés comme contexte « Informations ajoutées », dans l’ordre des clics."
+  }
+}

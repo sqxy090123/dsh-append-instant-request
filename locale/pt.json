@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Solicitação de adição imediata",
+    "description": "Mantém a fila e envia imediatamente as mensagens selecionadas como contexto «Informações adicionadas», na ordem dos cliques."
+  }
+}

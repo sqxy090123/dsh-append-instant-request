@@ -1,6 +1,6 @@
 import { randomUUID } from 'node:crypto'
 
-const APPEND_KIND = '追加信息'
+const APPEND_KIND = 'append-instant-request'
 
 /** Sessions whose latest assistant message contains tool calls. */
 const toolPhases = new Set()
@@ -41,7 +41,8 @@ function buildMessage(messages) {
     source: {
       kind: APPEND_KIND,
       form: 'notice',
-      summary: `已立即发送 ${messages.length} 条排队信息`,
+      summary: `Sent ${messages.length} queued message(s) immediately`,
+      count: messages.length,
       messageIds: messages.map(message => message.id),
     },
   }
