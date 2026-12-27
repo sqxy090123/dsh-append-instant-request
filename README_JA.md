@@ -8,7 +8,14 @@ DeepSeek Harness がツールを実行している間にユーザーが送信し
 
 ## インストール
 
-GitHub から直接インストールできます。
+npm からインストールできます。
+
+```sh
+npm install dsh-append-instant-request
+dsh plugin add dsh-append-instant-request
+```
+
+または GitHub から直接インストールできます。
 
 ```sh
 dsh plugin add github:sqxy090123/dsh-append-instant-request

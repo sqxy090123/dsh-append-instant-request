@@ -8,7 +8,14 @@ Lorsque DeepSeek Harness exécute un outil et que l’utilisateur envoie des mes
 
 ## Installation
 
-Installez directement depuis GitHub :
+Installez depuis npm :
+
+```sh
+npm install dsh-append-instant-request
+dsh plugin add dsh-append-instant-request
+```
+
+Ou directement depuis GitHub :
 
 ```sh
 dsh plugin add github:sqxy090123/dsh-append-instant-request

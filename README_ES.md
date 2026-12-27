@@ -8,7 +8,14 @@ Cuando DeepSeek Harness ejecuta una herramienta y el usuario envía mensajes que
 
 ## Instalación
 
-Instala directamente desde GitHub:
+Instala desde npm:
+
+```sh
+npm install dsh-append-instant-request
+dsh plugin add dsh-append-instant-request
+```
+
+O directamente desde GitHub:
 
 ```sh
 dsh plugin add github:sqxy090123/dsh-append-instant-request

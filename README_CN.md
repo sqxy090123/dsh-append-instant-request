@@ -8,7 +8,14 @@
 
 ## 安装
 
-直接从 GitHub 安装：
+从 npm 安装：
+
+```sh
+npm install dsh-append-instant-request
+dsh plugin add dsh-append-instant-request
+```
+
+或直接从 GitHub 安装：
 
 ```sh
 dsh plugin add github:sqxy090123/dsh-append-instant-request

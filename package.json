@@ -1,16 +1,29 @@
 {
-  "name": "@local/dsh-append-instant-request",
-  "version": "1.2.0",
-  "private": true,
+  "name": "dsh-append-instant-request",
+  "version": "1.2.1",
   "type": "module",
   "description": "保留等待队列，将用户点击立即发送的排队消息按点击顺序合并为追加信息上下文注入。",
   "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek",
+    "deepseek-harness",
+    "cordis",
+    "queue",
+    "context-injection"
+  ],
+  "homepage": "https://github.com/sqxy090123/dsh-append-instant-request#readme",
+  "bugs": {
+    "url": "https://github.com/sqxy090123/dsh-append-instant-request/issues"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/sqxy090123/dsh-append-instant-request.git"
   },
   "exports": {
     ".": "./index.js",
+    "./core": "./core.js",
     "./client": "./client.js",
     "./locale/*.json": "./locale/*.json",
     "./icon": "./icon.svg",
@@ -18,6 +31,7 @@
   },
   "files": [
     "index.js",
+    "core.js",
     "client.js",
     "cordis.patch.yml",
     "locale/*.json",
@@ -26,6 +40,9 @@
     "LICENSE",
     "docs"
   ],
+  "scripts": {
+    "test": "node --test"
+  },
   "engines": {
     "dsh": "^0.4.0-alpha.2"
   },

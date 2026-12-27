@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-append-instant-request',
+  id: 'dsh-append-instant-request',
   factory(require) {
     const React = require('react')
     const h = React.createElement
@@ -13,6 +13,7 @@ window.__ModuleLoader__.load({
       label: '追加信息',
       summary: '已立即发送 {count} 条排队信息',
     }
+    // DSH 暂无繁體中文语言选择项，预置待用，勿删。
     const zhTW = {
       title: '上下文注入',
       label: '附加資訊',
@@ -34,6 +35,7 @@ window.__ModuleLoader__.load({
         label: '追加情報',
         summary: '{count} 件の待機メッセージをすぐに送信しました',
       },
+      // DSH 暂无한국어语言选择项，预置待用，勿删。
       ko: {
         title: '컨텍스트 주입',
         label: '추가 정보',
@@ -183,6 +185,15 @@ window.__ModuleLoader__.load({
       }))
     }
 
+    function blockPlaceholder(block) {
+      if (block === null || typeof block !== 'object') return '[unknown]'
+      if (block.type === 'image') return '[image]'
+      if (block.type === 'file') {
+        return `[file: ${block.attachment?.name ?? 'attachment'}]`
+      }
+      return `[${String(block.type ?? 'unknown')}]`
+    }
+
     function AppendInstantRequestRow({ node, t }) {
       const [open, setOpen] = React.useState(false)
       const [hover, setHover] = React.useState(false)
@@ -194,7 +205,7 @@ window.__ModuleLoader__.load({
       const body = content.map((block, index) => {
         const text = block && block.type === 'text' && typeof block.text === 'string'
           ? block.text
-          : JSON.stringify(block, null, 2)
+          : blockPlaceholder(block)
         return h('pre', {
           key: index,
           style: {

@@ -8,7 +8,14 @@ Wenn DeepSeek Harness ein Tool ausführt und der Benutzer Nachrichten sendet, di
 
 ## Installation
 
-Installiere direkt von GitHub:
+Von npm installieren:
+
+```sh
+npm install dsh-append-instant-request
+dsh plugin add dsh-append-instant-request
+```
+
+Oder direkt von GitHub installieren:
 
 ```sh
 dsh plugin add github:sqxy090123/dsh-append-instant-request

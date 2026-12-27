@@ -8,7 +8,14 @@ When DeepSeek Harness is running a tool and the user sends messages that enter t
 
 ## Installation
 
-Install directly from GitHub:
+Install from npm:
+
+```sh
+npm install dsh-append-instant-request
+dsh plugin add dsh-append-instant-request
+```
+
+Or install directly from GitHub:
 
 ```sh
 dsh plugin add github:sqxy090123/dsh-append-instant-request
