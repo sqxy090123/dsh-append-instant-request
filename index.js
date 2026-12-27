@@ -50,8 +50,9 @@ function rememberSelected(key, messages) {
 
 export function apply(ctx) {
   // A tool phase starts as soon as the assistant has called a tool, including
-  // the short window before tools/execute begins. It lasts until the next
-  // pre-step, when explicitly selected next-step messages are appended.
+  // the short window before tools/execute begins. It lasts until the turn
+  // closes or until a pre-step actually wraps explicitly selected next-step
+  // messages; an empty enter pre-step inside the phase keeps it alive.
   ctx.on('session/event', (session, event) => {
     const key = sessionKey(session)
     if (event.type === 'assistant/message') {
@@ -86,9 +87,14 @@ export function apply(ctx) {
     if (!isToolPhaseActive(key)) return decision
 
     const selectedIds = new Set(selectedMessages.get(key) ?? [])
-    clearSession(key)
     const selected = selectMessages(decision.messages, selectedIds)
+
+    // An enter pre-step with nothing selected still sits inside an ongoing
+    // tool phase (the model may call another tool after this step). Keep the
+    // marker so a message the user sends immediately after this step is still
+    // captured; only a step that wraps input ends this phase.
     if (selected.length === 0) return decision
+    clearSession(key)
 
     const combined = buildMessage(selected)
     return {
