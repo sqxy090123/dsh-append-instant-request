@@ -1,7 +1,7 @@
 [English](../README.md) | [简体中文](README_CN.md) | [日本語](README_JA.md) | [Español](README_ES.md) | [Français](README_FR.md) | Deutsch | [Русский](README_RU.md) | [Português](README_PT.md)
 
 > [!WARNING]
-> **Dieses Plugin ist archiviert und wird nicht mehr gepflegt.** DeepSeek Harness hat in 0.4.0-rc.2 die native Unterstützung für das sofortige Senden wartender Nachrichten bestätigt, daher ist die von diesem Plugin gebotene Einfügung von Zusatzinformationen nun eingebaut. Aktualisiere DSH und deinstalliere dieses Plugin. Das Repository bleibt als Referenz schreibgeschützt erhalten.
+> **Dieses Plugin wird nicht mehr gepflegt.** DeepSeek Harness 0.4.0-rc.1 unterstützt das sofortige Senden wartender Nachrichten jetzt nativ, daher ist die von diesem Plugin gebotene Einfügung von Zusatzinformationen eingebaut. Aktualisiere DSH und deinstalliere dieses Plugin. Das Repository bleibt als Referenz verfügbar; die Pflege könnte wieder aufgenommen werden, falls die native Funktion nicht ausreicht.
 
 # Sofortige Zusatzanfrage
 

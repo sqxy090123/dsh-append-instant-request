@@ -1,7 +1,7 @@
 [English](../README.md) | 简体中文 | [日本語](README_JA.md) | [Español](README_ES.md) | [Français](README_FR.md) | [Deutsch](README_DE.md) | [Русский](README_RU.md) | [Português](README_PT.md)
 
 > [!WARNING]
-> **本插件已归档，不再维护。** DeepSeek Harness 已确认在 0.4.0-rc.2 中原生支持立即发送排队消息，本插件提供的追加信息注入能力已由官方内置。请升级 DSH 并卸载本插件。仓库保留为只读存档。
+> **本插件已停止维护。** DeepSeek Harness 已在 0.4.0-rc.1 中原生支持立即发送排队消息，本插件提供的追加信息注入能力已由官方内置。请升级 DSH 并卸载本插件。仓库继续保留供参考，若官方功能不够用，维护可能恢复。
 
 # 立即追加请求
 

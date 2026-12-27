@@ -1,7 +1,7 @@
 [English](../README.md) | [简体中文](README_CN.md) | [日本語](README_JA.md) | [Español](README_ES.md) | [Français](README_FR.md) | [Deutsch](README_DE.md) | [Русский](README_RU.md) | Português
 
 > [!WARNING]
-> **Este plugin está arquivado e não é mais mantido.** O DeepSeek Harness confirmou suporte nativo para enviar mensagens em fila imediatamente no 0.4.0-rc.2, então a injeção de informações adicionais deste plugin agora é integrada. Atualize o DSH e desinstale este plugin. O repositório permanece somente leitura para referência.
+> **Este plugin não é mais mantido.** O DeepSeek Harness 0.4.0-rc.1 passou a suportar nativamente o envio imediato de mensagens em fila, então a injeção de informações adicionais deste plugin agora é integrada. Atualize o DSH e desinstale este plugin. O repositório continua disponível para referência, e a manutenção pode ser retomada se o recurso nativo se mostrar insuficiente.
 
 # Solicitação de adição imediata
 

@@ -1,7 +1,7 @@
 [English](../README.md) | [简体中文](README_CN.md) | [日本語](README_JA.md) | Español | [Français](README_FR.md) | [Deutsch](README_DE.md) | [Русский](README_RU.md) | [Português](README_PT.md)
 
 > [!WARNING]
-> **Este plugin está archivado y ya no se mantiene.** DeepSeek Harness confirmó el soporte nativo para enviar mensajes en cola de inmediato en 0.4.0-rc.2, por lo que la inyección de información adjunta que ofrecía este plugin ya está integrada. Actualiza DSH y desinstala este plugin. El repositorio se conserva en solo lectura como referencia.
+> **Este plugin ya no se mantiene.** DeepSeek Harness 0.4.0-rc.1 incorporó de forma nativa el envío inmediato de mensajes en cola, por lo que la inyección de información adjunta que ofrecía este plugin ahora está integrada. Actualiza DSH y desinstala este plugin. El repositorio sigue disponible como referencia y el mantenimiento podría reanudarse si la función nativa resulta insuficiente.
 
 # Solicitud de adición inmediata
 

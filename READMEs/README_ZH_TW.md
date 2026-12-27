@@ -1,7 +1,7 @@
 [English](../README.md) | [简体中文](README_CN.md) | [日本語](README_JA.md) | [Español](README_ES.md) | [Français](README_FR.md) | [Deutsch](README_DE.md) | [Русский](README_RU.md) | [Português](README_PT.md)
 
 > [!WARNING]
-> **本外掛已封存，不再維護。** DeepSeek Harness 已確認在 0.4.0-rc.2 中原生支援立即傳送排隊訊息，本外掛提供的附加資訊注入能力已由官方內建。請升級 DSH 並解除安裝本外掛。儲存庫保留為唯讀存檔。
+> **本外掛已停止維護。** DeepSeek Harness 已在 0.4.0-rc.1 中原生支援立即傳送排隊訊息，本外掛提供的附加資訊注入能力已由官方內建。請升級 DSH 並解除安裝本外掛。儲存庫繼續保留供參考，若官方功能不足，維護可能恢復。
 
 # 立即附加請求
 

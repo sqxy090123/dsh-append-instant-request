@@ -1,7 +1,7 @@
 [English](../README.md) | [简体中文](README_CN.md) | [日本語](README_JA.md) | [Español](README_ES.md) | Français | [Deutsch](README_DE.md) | [Русский](README_RU.md) | [Português](README_PT.md)
 
 > [!WARNING]
-> **Ce plugin est archivé et n'est plus maintenu.** DeepSeek Harness a confirmé la prise en charge native de l'envoi immédiat des messages en file d'attente dans 0.4.0-rc.2, l'injection d'informations ajoutées fournie par ce plugin est désormais intégrée. Mettez à jour DSH et désinstallez ce plugin. Le dépôt reste en lecture seule à titre de référence.
+> **Ce plugin n'est plus maintenu.** DeepSeek Harness 0.4.0-rc.1 prend désormais en charge nativement l'envoi immédiat des messages en file d'attente ; l'injection d'informations ajoutées fournie par ce plugin est intégrée. Mettez à jour DSH et désinstallez ce plugin. Le dépôt reste disponible à titre de référence, et la maintenance pourrait reprendre si la fonction native s'avère insuffisante.
 
 # Demande d’ajout immédiate
 

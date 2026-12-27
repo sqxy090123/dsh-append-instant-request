@@ -1,7 +1,7 @@
 English | [简体中文](READMEs/README_CN.md) | [日本語](READMEs/README_JA.md) | [Español](READMEs/README_ES.md) | [Français](READMEs/README_FR.md) | [Deutsch](READMEs/README_DE.md) | [Русский](READMEs/README_RU.md) | [Português](READMEs/README_PT.md)
 
 > [!WARNING]
-> **This plugin is archived and no longer maintained.** DeepSeek Harness has confirmed native support for sending queued messages immediately in 0.4.0-rc.2, so the appended-info injection this plugin provided is now built in. Upgrade DSH and uninstall this plugin. The repository is kept read-only for reference.
+> **This plugin is no longer maintained.** DeepSeek Harness 0.4.0-rc.1 natively supports sending queued messages immediately, so the appended-info injection this plugin provided is now built in. Upgrade DSH and uninstall this plugin. The repository stays available for reference, and maintenance may resume if the native feature proves inadequate.
 
 # Instant append request
 
