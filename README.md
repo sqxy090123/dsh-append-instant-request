@@ -1,4 +1,4 @@
-English | [简体中文](README_CN.md) | [日本語](README_JA.md) | [Español](README_ES.md) | [Français](README_FR.md) | [Deutsch](README_DE.md) | [Русский](README_RU.md) | [Português](README_PT.md)
+English | [简体中文](READMEs/README_CN.md) | [日本語](READMEs/README_JA.md) | [Español](READMEs/README_ES.md) | [Français](READMEs/README_FR.md) | [Deutsch](READMEs/README_DE.md) | [Русский](READMEs/README_RU.md) | [Português](READMEs/README_PT.md)
 
 # Instant append request
 

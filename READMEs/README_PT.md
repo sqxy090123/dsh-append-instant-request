@@ -1,10 +1,10 @@
-[English](README.md) | [简体中文](README_CN.md) | [日本語](README_JA.md) | [Español](README_ES.md) | [Français](README_FR.md) | [Deutsch](README_DE.md) | [Русский](README_RU.md) | Português
+[English](../README.md) | [简体中文](README_CN.md) | [日本語](README_JA.md) | [Español](README_ES.md) | [Français](README_FR.md) | [Deutsch](README_DE.md) | [Русский](README_RU.md) | Português
 
 # Solicitação de adição imediata
 
 Quando o DeepSeek Harness está executando uma ferramenta e o usuário envia mensagens que entram na fila de espera, a fila permanece intacta. Clique no botão de avião de papel de uma mensagem na fila (Steer / enviar imediatamente) para movê-la para a lista de envio da próxima etapa. O plugin combina as mensagens selecionadas em uma injeção de contexto «Informações adicionadas», na ordem dos cliques. As mensagens não clicadas permanecem na fila de espera para o próximo turno.
 
-![Pré-visualização em português da linha de injeção de contexto](docs/preview.pt.png)
+![Pré-visualização em português da linha de injeção de contexto](../docs/preview.pt.png)
 
 ## Instalação
 

@@ -1,10 +1,10 @@
-[English](README.md) | [简体中文](README_CN.md) | [日本語](README_JA.md) | [Español](README_ES.md) | [Français](README_FR.md) | [Deutsch](README_DE.md) | [Русский](README_RU.md) | [Português](README_PT.md)
+[English](../README.md) | [简体中文](README_CN.md) | [日本語](README_JA.md) | [Español](README_ES.md) | [Français](README_FR.md) | [Deutsch](README_DE.md) | [Русский](README_RU.md) | [Português](README_PT.md)
 
 # 즉시 추가 요청
 
 > 최소 설명: DSH의 현재 언어 선택기에는 한국어가 없습니다. 이 플러그인은 시스템 언어가 아니라 DSH의 언어 설정만 읽으므로 DSH에서는 이 언어가 활성화되지 않으며, 현지화에 실패하면 영어로 대체됩니다.
 
-![English fallback preview](docs/preview.en.png)
+![English fallback preview](../docs/preview.en.png)
 
 DeepSeek Harness가 도구를 실행하는 동안 사용자가 보낸 메시지가 대기 큐에 들어가면 큐는 그대로 유지됩니다. 대기 메시지의 종이비행기 보내기 버튼(Steer / 즉시 보내기)을 클릭하면 해당 메시지가 다음 단계의 보내기 목록에 추가됩니다. 플러그인은 선택한 메시지를 클릭한 순서대로 하나의 “추가 정보” 컨텍스트 주입으로 합칩니다. 클릭하지 않은 메시지는 대기 큐에 남아 다음 턴에 처리됩니다.
 

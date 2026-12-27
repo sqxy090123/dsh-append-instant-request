@@ -1,10 +1,10 @@
-[English](README.md) | [简体中文](README_CN.md) | [日本語](README_JA.md) | [Español](README_ES.md) | Français | [Deutsch](README_DE.md) | [Русский](README_RU.md) | [Português](README_PT.md)
+[English](../README.md) | [简体中文](README_CN.md) | [日本語](README_JA.md) | [Español](README_ES.md) | Français | [Deutsch](README_DE.md) | [Русский](README_RU.md) | [Português](README_PT.md)
 
 # Demande d’ajout immédiate
 
 Lorsque DeepSeek Harness exécute un outil et que l’utilisateur envoie des messages qui entrent dans la file d’attente, celle-ci reste intacte. Cliquez sur le bouton d’envoi en forme d’avion en papier d’un message en attente (Steer / envoyer immédiatement) pour le déplacer dans la liste d’envoi de l’étape suivante. Le plugin fusionne les messages sélectionnés en une injection de contexte « Informations ajoutées », dans l’ordre des clics. Les messages non cliqués restent dans la file d’attente et sont traités au tour suivant.
 
-![Aperçu français de la ligne d’injection de contexte](docs/preview.fr.png)
+![Aperçu français de la ligne d’injection de contexte](../docs/preview.fr.png)
 
 ## Installation
 

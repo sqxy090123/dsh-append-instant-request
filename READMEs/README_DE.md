@@ -1,10 +1,10 @@
-[English](README.md) | [简体中文](README_CN.md) | [日本語](README_JA.md) | [Español](README_ES.md) | [Français](README_FR.md) | Deutsch | [Русский](README_RU.md) | [Português](README_PT.md)
+[English](../README.md) | [简体中文](README_CN.md) | [日本語](README_JA.md) | [Español](README_ES.md) | [Français](README_FR.md) | Deutsch | [Русский](README_RU.md) | [Português](README_PT.md)
 
 # Sofortige Zusatzanfrage
 
 Wenn DeepSeek Harness ein Tool ausführt und der Benutzer Nachrichten sendet, die in die Warteschlange gelangen, bleibt die Warteschlange erhalten. Klicken Sie bei einer Nachricht in der Warteschlange auf die Papierflieger-Schaltfläche (Steer / sofort senden), um sie in die Sendeliste für den nächsten Schritt zu verschieben. Das Plugin fasst die ausgewählten Nachrichten in Klickreihenfolge zu einer Kontextinjektion „Zusätzliche Informationen“ zusammen. Nicht angeklickte Nachrichten bleiben in der Warteschlange und werden im nächsten Durchlauf verarbeitet.
 
-![Deutsche Vorschau der Kontextinjektionszeile](docs/preview.de.png)
+![Deutsche Vorschau der Kontextinjektionszeile](../docs/preview.de.png)
 
 ## Installation
 

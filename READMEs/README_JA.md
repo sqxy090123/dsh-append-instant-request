@@ -1,10 +1,10 @@
-[English](README.md) | [简体中文](README_CN.md) | 日本語 | [Español](README_ES.md) | [Français](README_FR.md) | [Deutsch](README_DE.md) | [Русский](README_RU.md) | [Português](README_PT.md)
+[English](../README.md) | [简体中文](README_CN.md) | 日本語 | [Español](README_ES.md) | [Français](README_FR.md) | [Deutsch](README_DE.md) | [Русский](README_RU.md) | [Português](README_PT.md)
 
 # 即時追加リクエスト
 
 DeepSeek Harness がツールを実行している間にユーザーが送信したメッセージが待機キューに入ると、キューはそのまま保持されます。キュー内のメッセージの紙飛行機送信ボタン（Steer／すぐに送信）をクリックすると、そのメッセージが次のステップの送信リストに追加されます。プラグインは選択されたメッセージをクリック順に 1 つの「追加情報」コンテキスト注入へまとめます。クリックされなかったメッセージは待機キューに残り、次のターンで処理されます。
 
-![日本語のコンテキスト注入行のプレビュー](docs/preview.ja.png)
+![日本語のコンテキスト注入行のプレビュー](../docs/preview.ja.png)
 
 ## インストール
 

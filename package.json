@@ -1,6 +1,6 @@
 {
   "name": "dsh-append-instant-request",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "type": "module",
   "description": "保留等待队列，将用户点击立即发送的排队消息按点击顺序合并为追加信息上下文注入。",
   "license": "MIT",
@@ -37,6 +37,7 @@
     "locale/*.json",
     "icon.svg",
     "README*.md",
+    "READMEs",
     "LICENSE",
     "docs"
   ],

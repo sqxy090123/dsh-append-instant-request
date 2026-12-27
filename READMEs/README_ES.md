@@ -1,10 +1,10 @@
-[English](README.md) | [简体中文](README_CN.md) | [日本語](README_JA.md) | Español | [Français](README_FR.md) | [Deutsch](README_DE.md) | [Русский](README_RU.md) | [Português](README_PT.md)
+[English](../README.md) | [简体中文](README_CN.md) | [日本語](README_JA.md) | Español | [Français](README_FR.md) | [Deutsch](README_DE.md) | [Русский](README_RU.md) | [Português](README_PT.md)
 
 # Solicitud de adición inmediata
 
 Cuando DeepSeek Harness ejecuta una herramienta y el usuario envía mensajes que entran en la cola de espera, la cola permanece intacta. Haz clic en el botón de avión de papel de un mensaje en cola (Steer / enviar inmediatamente) para moverlo a la lista de envío del siguiente paso. El plugin combina los mensajes seleccionados en una inyección de contexto «Información añadida» en el orden de los clics. Los mensajes no seleccionados permanecen en la cola de espera para el siguiente turno.
 
-![Vista previa en español de la fila de inyección de contexto](docs/preview.es.png)
+![Vista previa en español de la fila de inyección de contexto](../docs/preview.es.png)
 
 ## Instalación
 

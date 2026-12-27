@@ -1,10 +1,10 @@
-[English](README.md) | [简体中文](README_CN.md) | [日本語](README_JA.md) | [Español](README_ES.md) | [Français](README_FR.md) | [Deutsch](README_DE.md) | [Русский](README_RU.md) | [Português](README_PT.md)
+[English](../README.md) | [简体中文](README_CN.md) | [日本語](README_JA.md) | [Español](README_ES.md) | [Français](README_FR.md) | [Deutsch](README_DE.md) | [Русский](README_RU.md) | [Português](README_PT.md)
 
 # 立即附加請求
 
 > 最小化說明：DSH 目前的語言選擇器不提供繁體中文。本外掛只讀取 DSH 的語言設定，不讀取系統語言，因此此語系在 DSH 中不會生效；本地化失敗時會回退英文。
 
-![English fallback preview](docs/preview.en.png)
+![English fallback preview](../docs/preview.en.png)
 
 當 DeepSeek Harness 正在執行工具，而使用者送出的訊息進入等待佇列時，等待佇列會保持原樣。點擊佇列訊息右側的紙飛機傳送按鈕（Steer／立即傳送），即可將該訊息加入下一步傳送清單。外掛會依點擊順序，將選取的訊息合併為一則「附加資訊」上下文注入。沒有點擊的訊息會繼續留在等待佇列，作為下一輪對話處理。
 
