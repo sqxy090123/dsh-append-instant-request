@@ -1,8 +1,5 @@
 [English](../README.md) | [简体中文](README_CN.md) | [日本語](README_JA.md) | Español | [Français](README_FR.md) | [Deutsch](README_DE.md) | [Русский](README_RU.md) | [Português](README_PT.md)
 
-> [!WARNING]
-> **Este plugin ya no se mantiene.** DeepSeek Harness 0.4.0-rc.1 incorporó de forma nativa el envío inmediato de mensajes en cola, por lo que la inyección de información adjunta que ofrecía este plugin ahora está integrada. Actualiza DSH y desinstala este plugin. El repositorio sigue disponible como referencia y el mantenimiento podría reanudarse si la función nativa resulta insuficiente.
-
 # Solicitud de adición inmediata
 
 Cuando DeepSeek Harness ejecuta una herramienta y el usuario envía mensajes que entran en la cola de espera, la cola permanece intacta. Haz clic en el botón de avión de papel de un mensaje en cola (Steer / enviar inmediatamente) para moverlo a la lista de envío del siguiente paso. El plugin combina los mensajes seleccionados en una inyección de contexto «Información añadida» en el orden de los clics. Los mensajes no seleccionados permanecen en la cola de espera para el siguiente turno.

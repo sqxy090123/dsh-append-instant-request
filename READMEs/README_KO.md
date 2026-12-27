@@ -1,8 +1,5 @@
 [English](../README.md) | [简体中文](README_CN.md) | [日本語](README_JA.md) | [Español](README_ES.md) | [Français](README_FR.md) | [Deutsch](README_DE.md) | [Русский](README_RU.md) | [Português](README_PT.md)
 
-> [!WARNING]
-> **이 플러그인은 더 이상 유지보수되지 않습니다.** DeepSeek Harness 0.4.0-rc.1에서 대기 중인 메시지를 즉시 보내는 기능을 기본 지원하게 되면서, 이 플러그인이 제공하던 추가 정보 주입 기능은 이제 기본으로 내장됩니다. DSH를 업그레이드하고 이 플러그인을 제거하세요. 저장소는 참고용으로 남겨 두며, 기본 기능이 부족하다고 판단되면 유지보수를 재개할 수 있습니다.
-
 # 즉시 추가 요청
 
 > 최소 설명: DSH의 현재 언어 선택기에는 한국어가 없습니다. 이 플러그인은 시스템 언어가 아니라 DSH의 언어 설정만 읽으므로 DSH에서는 이 언어가 활성화되지 않으며, 현지화에 실패하면 영어로 대체됩니다.

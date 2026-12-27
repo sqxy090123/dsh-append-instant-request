@@ -1,8 +1,5 @@
 [English](../README.md) | 简体中文 | [日本語](README_JA.md) | [Español](README_ES.md) | [Français](README_FR.md) | [Deutsch](README_DE.md) | [Русский](README_RU.md) | [Português](README_PT.md)
 
-> [!WARNING]
-> **本插件已停止维护。** DeepSeek Harness 已在 0.4.0-rc.1 中原生支持立即发送排队消息，本插件提供的追加信息注入能力已由官方内置。请升级 DSH 并卸载本插件。仓库继续保留供参考，若官方功能不够用，维护可能恢复。
-
 # 立即追加请求
 
 当 DeepSeek Harness 正在执行工具、而用户发送的消息进入等待队列时，等待队列保持原样。点击排队消息右侧的纸飞机发送按钮（Steer / 立即发送），即可把该消息加入下一步发送列表。插件会按点击顺序，把选中的消息合并成一条“追加信息”上下文注入。没有被点击的消息继续留在等待队列，作为下一轮对话处理。

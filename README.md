@@ -1,8 +1,5 @@
 English | [简体中文](READMEs/README_CN.md) | [日本語](READMEs/README_JA.md) | [Español](READMEs/README_ES.md) | [Français](READMEs/README_FR.md) | [Deutsch](READMEs/README_DE.md) | [Русский](READMEs/README_RU.md) | [Português](READMEs/README_PT.md)
 
-> [!WARNING]
-> **This plugin is no longer maintained.** DeepSeek Harness 0.4.0-rc.1 natively supports sending queued messages immediately, so the appended-info injection this plugin provided is now built in. Upgrade DSH and uninstall this plugin. The repository stays available for reference, and maintenance may resume if the native feature proves inadequate.
-
 # Instant append request
 
 When DeepSeek Harness is running a tool and the user sends messages that enter the waiting queue, the queue stays intact. Click the paper-plane send button on a queued message (Steer / send immediately) to move it into the next-step send list. The plugin merges the selected messages into one “Appended info” context injection in click order. Messages that are not clicked stay in the waiting queue for the next turn.

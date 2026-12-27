@@ -1,8 +1,5 @@
 [English](../README.md) | [简体中文](README_CN.md) | [日本語](README_JA.md) | [Español](README_ES.md) | Français | [Deutsch](README_DE.md) | [Русский](README_RU.md) | [Português](README_PT.md)
 
-> [!WARNING]
-> **Ce plugin n'est plus maintenu.** DeepSeek Harness 0.4.0-rc.1 prend désormais en charge nativement l'envoi immédiat des messages en file d'attente ; l'injection d'informations ajoutées fournie par ce plugin est intégrée. Mettez à jour DSH et désinstallez ce plugin. Le dépôt reste disponible à titre de référence, et la maintenance pourrait reprendre si la fonction native s'avère insuffisante.
-
 # Demande d’ajout immédiate
 
 Lorsque DeepSeek Harness exécute un outil et que l’utilisateur envoie des messages qui entrent dans la file d’attente, celle-ci reste intacte. Cliquez sur le bouton d’envoi en forme d’avion en papier d’un message en attente (Steer / envoyer immédiatement) pour le déplacer dans la liste d’envoi de l’étape suivante. Le plugin fusionne les messages sélectionnés en une injection de contexte « Informations ajoutées », dans l’ordre des clics. Les messages non cliqués restent dans la file d’attente et sont traités au tour suivant.

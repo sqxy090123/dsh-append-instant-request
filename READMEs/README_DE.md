@@ -1,8 +1,5 @@
 [English](../README.md) | [简体中文](README_CN.md) | [日本語](README_JA.md) | [Español](README_ES.md) | [Français](README_FR.md) | Deutsch | [Русский](README_RU.md) | [Português](README_PT.md)
 
-> [!WARNING]
-> **Dieses Plugin wird nicht mehr gepflegt.** DeepSeek Harness 0.4.0-rc.1 unterstützt das sofortige Senden wartender Nachrichten jetzt nativ, daher ist die von diesem Plugin gebotene Einfügung von Zusatzinformationen eingebaut. Aktualisiere DSH und deinstalliere dieses Plugin. Das Repository bleibt als Referenz verfügbar; die Pflege könnte wieder aufgenommen werden, falls die native Funktion nicht ausreicht.
-
 # Sofortige Zusatzanfrage
 
 Wenn DeepSeek Harness ein Tool ausführt und der Benutzer Nachrichten sendet, die in die Warteschlange gelangen, bleibt die Warteschlange erhalten. Klicken Sie bei einer Nachricht in der Warteschlange auf die Papierflieger-Schaltfläche (Steer / sofort senden), um sie in die Sendeliste für den nächsten Schritt zu verschieben. Das Plugin fasst die ausgewählten Nachrichten in Klickreihenfolge zu einer Kontextinjektion „Zusätzliche Informationen“ zusammen. Nicht angeklickte Nachrichten bleiben in der Warteschlange und werden im nächsten Durchlauf verarbeitet.
