@@ -1,5 +1,8 @@
 [English](../README.md) | [简体中文](README_CN.md) | [日本語](README_JA.md) | [Español](README_ES.md) | [Français](README_FR.md) | [Deutsch](README_DE.md) | [Русский](README_RU.md) | Português
 
+> [!WARNING]
+> **Este plugin está arquivado e não é mais mantido.** O DeepSeek Harness confirmou suporte nativo para enviar mensagens em fila imediatamente no 0.4.0-rc.2, então a injeção de informações adicionais deste plugin agora é integrada. Atualize o DSH e desinstale este plugin. O repositório permanece somente leitura para referência.
+
 # Solicitação de adição imediata
 
 Quando o DeepSeek Harness está executando uma ferramenta e o usuário envia mensagens que entram na fila de espera, a fila permanece intacta. Clique no botão de avião de papel de uma mensagem na fila (Steer / enviar imediatamente) para movê-la para a lista de envio da próxima etapa. O plugin combina as mensagens selecionadas em uma injeção de contexto «Informações adicionadas», na ordem dos cliques. As mensagens não clicadas permanecem na fila de espera para o próximo turno.
